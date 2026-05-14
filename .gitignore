@@ -1,0 +1,13 @@
+openvid_shards*
+out_preprocess_debug
+output_compare
+output_decode_view_none
+output_smoke_grid32
+output_smoke_track_check
+output_smoke_track_check_more
+
+__pycache__/
+*.csv
+data/
+
+cotracker.egg-info/
